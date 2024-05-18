@@ -29,44 +29,19 @@ A color name string for customizing the tag's display color
 - String, Optional
 - Used for display
 
-## Tag Examples:
+## Tag Search Examples:
 
-### League of Legends
+Using for example, a library of files tagged with the following tags:
 
-- `name`: "League of Legends"
-- `shorthand`: "LoL"
-- `aliases`: ["League"]
-- `subtags`: ["Game", "Fantasy"]
+| *Tag* | `name` | `shorthand` | `aliases` | `subtags` |
+| --- | --- | --- | --- | --- |
+| League of Legends | "League of Legends" | "LoL" | ["League"] | ["Game", "Fantasy"] |
+| Arcane | "Arcane" | "" | [] | ["League of Legends", "Cartoon"] |
+| Jinx (LoL) | "Jinx Piltover" | "Jinx" | ["Jinxy", "Jinxy Poo"] | ["League of Legends", "Arcane", "Character"] |
+| Zander (Arcane) | "Zander Zanderson" | "Zander" | [] | ["Arcane", "Character"] |
+| Mr. Legend (LoL) | "Mr. Legend" | "" | [] | ["League of Legends", "Character"] |
 
-### Arcane
-
-- `name`: "Arcane"
-- `shorthand`: ""
-- `aliases`: []
-- `subtags`: ["League of Legends", "Cartoon"]
-
-### Jinx (LoL)
-
-- `name`: "Jinx Piltover"
-- `shorthand`: "Jinx"
-- `aliases`: ["Jinxy", "Jinxy Poo"]
-- `subtags`: ["League of Legends", "Arcane", "Character"]
-
-### Zander (Arcane)
-
-- `name`: "Zander Zanderson"
-- `shorthand`: "Zander"
-- `aliases`: []
-- `subtags`: ["Arcane", "Character"]
-
-### Mr. Legend (LoL)
-
-- `name`: "Mr. Legend"
-- `shorthand`: ""
-- `aliases`: []
-- `subtags`: ["League of Legends", "Character"]
-
-### Query "League of Legends" returns results for:
+#### Query "League of Legends" returns results for:
 
 - League of Legends [because of "League of Legend"'s name]
 - Arcane [because of "Arcane"'s subtag]
@@ -74,7 +49,7 @@ A color name string for customizing the tag's display color
 - Mr. Legend (LoL) [because of "Mr. Legned (LoL)'s subtag"]
 - Zander (Arcane) [because of "Zander Zanderson"'s subtag ("Arcane")'s subtag]
 
-### Query "LoL" returns results for:
+#### Query "LoL" returns results for:
 
 - League of Legends [because of "League of Legend"'s shorthand]
 - LoL [because of "League of Legend"'s shorthand]
@@ -83,7 +58,7 @@ A color name string for customizing the tag's display color
 - Mr. Legend (LoL) [because of "Mr. Legned (LoL)'s subtag"]
 - Zander (Arcane) [because of "Zander Zanderson"'s subtag ("Arcane")'s subtag]
 
-### Query "Arcane" returns results for:
+#### Query "Arcane" returns results for:
 
 - Arcane [because of "Arcane"'s name]
 - Jinx (LoL) [because of "Jinx Piltover"'s subtag "Arcane"]
