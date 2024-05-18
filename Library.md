@@ -1,2 +1,2 @@
 # Library
-A library is...
+The library is how TagStudio represents your chosen directory. In this vault-like system, all files within this directory are represented by [entries](https://github.com/TagStudioDev/TagStudio/wiki/Entry), which then contain metadata fields. All TagStudio data for a Library is stored within a `.TagStudio` folder at the root of the library's directory.
