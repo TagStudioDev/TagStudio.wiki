@@ -31,35 +31,35 @@ Tags are small data objects that represent an attribute of something. A person, 
 
 ## Tag Examples:
 
-#### League of Legends
+### League of Legends
 
 - `name`: "League of Legends"
 - `shorthand`: "LoL"
 - `aliases`: ["League"]
 - `subtags`: ["Game", "Fantasy"]
 
-#### Arcane
+### Arcane
 
 - `name`: "Arcane"
 - `shorthand`: ""
 - `aliases`: []
 - `subtags`: ["League of Legends", "Cartoon"]
 
-#### Jinx (LoL)
+### Jinx (LoL)
 
 - `name`: "Jinx Piltover"
 - `shorthand`: "Jinx"
 - `aliases`: ["Jinxy", "Jinxy Poo"]
 - `subtags`: ["League of Legends", "Arcane", "Character"]
 
-#### Zander (Arcane)
+### Zander (Arcane)
 
 - `name`: "Zander Zanderson"
 - `shorthand`: "Zander"
 - `aliases`: []
 - `subtags`: ["Arcane", "Character"]
 
-#### Mr. Legend (LoL)
+### Mr. Legend (LoL)
 
 - `name`: "Mr. Legend"
 - `shorthand`: ""
