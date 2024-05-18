@@ -1,33 +1,33 @@
 Tags are small data objects that represent an attribute of something. A person, place, thing, concept, you name it! Tags in TagStudio allow for more sophisticated [entry](https://github.com/TagStudioDev/TagStudio/wiki/Entry) organization and searching thanks to their ability to contain alternate names and spellings via aliases, relational organization thanks to parent tags, and more! Tags can be as simple or as powerful as you want to make them, and TagStudio aims to provide as much power to you as possible.
 
 # Tag Object Structure (v9.x.x):
-- `id`:
-  - ID for the tag.
-    - Int, Unique, Required
-    - Used for internal processing
-- `name`:
-  - The normal name of the tag, with no shortening or specification.
-    - String, Required
-    - Doesn't have to be unique
-    - Used for display, searching, and storing
-- `shorthand`:
-  - The shorthand name for the tag. Works like an alias but is used for specific display purposes.
-    - String, Optional
-    - Doesn't have to be unique
-    - Used for display and searching
-- `aliases`:
-  - Alternate names for the tag.
-    - List of Strings, Optional
-    - Recommended to be unique to this tag
-    - Used for searching
-- `subtags`:
-  - Other Tags that make up properties of this tag. Also called "parent tags".
-    - List of Strings, Optional
-    - Used for display (first subtag only) and searching.
-- `color`:
-  - A color name string for customizing the tag's display color
-    - String, Optional
-    - Used for display
+### `id`
+ID for the tag.
+- Int, Unique, Required
+- Used for internal processing
+### `name`
+The normal name of the tag, with no shortening or specification.
+- String, Required
+- Doesn't have to be unique
+- Used for display, searching, and storing
+### `shorthand`
+The shorthand name for the tag. Works like an alias but is used for specific display purposes.
+- String, Optional
+- Doesn't have to be unique
+- Used for display and searching
+### `aliases`
+Alternate names for the tag.
+- List of Strings, Optional
+- Recommended to be unique to this tag
+- Used for searching
+### `subtags`
+Other Tags that make up properties of this tag. Also called "parent tags".
+- List of Strings, Optional
+- Used for display (first subtag only) and searching.
+### `color`
+A color name string for customizing the tag's display color
+- String, Optional
+- Used for display
 
 ## Tag Examples:
 
