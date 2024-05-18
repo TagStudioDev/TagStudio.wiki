@@ -1,0 +1,1 @@
+The "Database Update", "DB Migration", or "SQLite Migration" is an upcoming update to TagStudio which will replace the current JSON [library](https://github.com/TagStudioDev/TagStudio/wiki/Library) with a SQL-based one, and will additionally include some fundamental changes to how some features such as [tags](https://github.com/TagStudioDev/TagStudio/wiki/Tag) will work.
